@@ -61,6 +61,14 @@ def test_ends_sentence_basic_and_trailing_quote():
     assert not _ends_sentence("well,")
 
 
+def test_arabic_script_punctuation_boundaries():
+    assert _ends_sentence("جاهز؟»")
+    assert _ends_sentence("ختم۔")
+    for word in ("نعم،", "نعم؛"):
+        assert _ends_soft(word)
+        assert not _ends_sentence(word)
+
+
 def test_ends_soft_only_clause_marks():
     assert _ends_soft("first,")
     assert _ends_soft("listen:")

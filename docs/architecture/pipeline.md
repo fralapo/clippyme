@@ -92,6 +92,9 @@ delivered. Layers always apply in this order:
 | Logo | Uploaded PNG watermark | Above the video content |
 | Banner | Platform logo + handle attribution | Topmost, rendered as its own pass |
 
+For subtitle line grouping, Arabic question marks and Urdu full stops end a sentence;
+Arabic commas and semicolons mark preferred clause breaks.
+
 Grade + Subtitles and Hook + Logo are fused into single encodes when both are
 enabled; fusion changes where a step renders, never the order. Each clip's
 compose is serialised by its clip lock.

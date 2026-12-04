@@ -790,10 +790,10 @@ def generate_ass_karaoke(transcript, clip_start, clip_end, output_path,
 # See docs/research/videolingo.md.
 
 # Sentence-final marks → ALWAYS end the current caption (never merge two
-# sentences onto one karaoke line). Includes CJK forms for safety.
-_SENTENCE_END = ".?!…。？！"
+# sentences onto one karaoke line). Includes CJK and Arabic-script punctuation.
+_SENTENCE_END = ".?!…。？！؟۔"
 # Soft clause marks → a *preferred* break point once the line is substantial.
-_SOFT_PUNCT = ",;:，；：、"
+_SOFT_PUNCT = ",;:，；：、،؛"
 # Trailing characters to peel off a token before inspecting its last glyph
 # (closing quotes/brackets sit AFTER the punctuation: `world."` / `(sì)`).
 _TRAIL_STRIP = "\"')]}»”’）」』"
